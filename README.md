@@ -19,6 +19,7 @@ The repository currently contains the following files and task directories:
 - **`FineTuning_ResNet.ipynb`** - Transfer learning and fine-tuning experiments using the ResNet architecture.
 - **`Laptop_Price_Predictiobon.ipynb`** - Machine learning pipeline for predicting laptop prices.
 - **`Marketing_Analysis mustafa.ipynb`** - Data science/marketing analysis explorations and outcomes.
+- **`Pakistan_Temperature_Prediction.ipynb`** - Temperature prediction model for Pakistan.
 - **`SDXL+ IP Adapter.ipynb`** - Image generation tasks combining SDXL (Stable Diffusion XL) and IP Adapters.
 - **`Unsupervised_Learning.ipynb`** - Explorations in unsupervised learning algorithms (clustering, dimensionality reduction).
 - **`mnist-perfect-100-using-knn.ipynb`** - Achieving high-accuracy (aiming for 100%) on MNIST dataset using K-Nearest Neighbors (KNN).
